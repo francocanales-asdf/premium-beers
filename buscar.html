@@ -1,0 +1,385 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buscar · Premium Beers</title><meta name="description" content="Cervezas importadas y artesanales, packs y gift packs. Arma tu pedido y envíalo por WhatsApp."><meta name="robots" content="noindex">
+<meta property="og:title" content="Buscar · Premium Beers"><meta property="og:description" content="Cervezas importadas y artesanales, packs y gift packs. Arma tu pedido y envíalo por WhatsApp."><meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="img/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css"></head><body class="">
+<div class="cin" role="marquee"><div class="on">Haz tu pedido por WhatsApp al 983 968 434</div><div class="">Consulta por el costo del delivery</div><div class="">Packs con vaso o copa de regalo en varias marcas</div></div>
+<header class="top"><div class="wrap">
+<button class="ib burg" data-open="mob" aria-label="Menú"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+<a class="logo" href="index.html" aria-label="Premium Beers, inicio"><img src="img/logo.png" alt="Premium Beers" width="52" height="52"><span>Premium<br>Beers</span></a>
+<nav class="nav"><div class=""><a href="tienda.html#todos">Tienda</a><div class="mega"><div class="wrap"><div class="tiles"><a class="mtile" href="tienda.html#promos"><img src="img/p/p03.webp" alt="" loading="lazy"><span>Promos</span></a><a class="mtile" href="tienda.html#packs"><img src="img/p/p18.webp" alt="" loading="lazy"><span>Packs variados</span></a><a class="mtile" href="tienda.html#cervezas"><img src="img/p/p29.webp" alt="" loading="lazy"><span>Nuestras cervezas</span></a><a class="mtile" href="tienda.html#sin-alcohol"><img src="img/p/p60.webp" alt="" loading="lazy"><span>Sin alcohol</span></a><a class="mtile" href="tienda.html#gift"><img src="img/p/p81.webp" alt="" loading="lazy"><span>Gift packs</span></a><a class="mtile" href="tienda.html#merch"><img src="img/p/p92.webp" alt="" loading="lazy"><span>Copas y vasos</span></a></div>
+<div><h5>Tienda</h5><a class="ml" href="tienda.html#todos">Todo el catálogo</a><a class="ml" href="tienda.html#promos">Promos</a><a class="ml" href="tienda.html#packs">Packs variados</a><a class="ml" href="tienda.html#cervezas">Nuestras cervezas</a><a class="ml" href="tienda.html#sin-alcohol">Sin alcohol</a><a class="ml" href="tienda.html#gift">Gift packs</a><a class="ml" href="tienda.html#merch">Copas y vasos</a>
+<a class="btn sm" style="margin-top:14px" href="tienda.html#todos">Ver todo</a></div></div></div></div><div class=""><a href="tienda.html#promos">Promos</a></div><div class=""><a href="tienda.html#gift">Gift packs</a></div><div class=""><a href="como-comprar.html">Cómo comprar</a></div></nav>
+<div class="acts"><a class="plan" href="https://wa.me/51983968434?text=Hola%20Premium%20Beers%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>983 968 434</a>
+<button class="ib" data-open="srch" aria-label="Buscar"><svg class="ico" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+<button class="ib" data-open="cart" aria-label="Tu pedido"><svg class="ico" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cnt"></span></button></div>
+</div></header><main><section class="lhead"><div class="wrap"><h1 class="h2" id="btit">Buscar</h1><p class="mu" id="bsub" style="margin-top:8px"></p>
+<form action="buscar.html" style="margin-top:20px;max-width:560px" class="news"><input name="q" id="bq" placeholder="Busca una cerveza, un pack o una copa"><button class="btn sm">Buscar</button></form></div></section>
+<div class="wrap" style="padding-top:32px;padding-bottom:72px"><div class="grid" id="bres"></div></div><template id="tpl-hofbrau-combinalas"><div class="pc" data-cat="promos" data-pais="Alemania" data-p="120" data-o="0">
+<div class="imw"><a class="im" href="producto-hofbrau-combinalas.html"><img src="img/p/p03.webp" alt="Hofbräu Combínalas" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="hofbrau-combinalas" aria-label="Agregar Hofbräu Combínalas al pedido">+</button></div>
+<a class="bd" href="producto-hofbrau-combinalas.html"><div class="n">Hofbräu Combínalas</div><div class="d">12 botellas de 330 ml + 1 vaso de 330 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;120</span></div></a></div></template><template id="tpl-hofbrau-helles-lager"><div class="pc" data-cat="promos" data-pais="Alemania" data-p="120" data-o="1">
+<div class="imw"><a class="im" href="producto-hofbrau-helles-lager.html"><img src="img/p/p04.webp" alt="Hofbräu Helles Lager" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="hofbrau-helles-lager" aria-label="Agregar Hofbräu Helles Lager al pedido">+</button></div>
+<a class="bd" href="producto-hofbrau-helles-lager.html"><div class="n">Hofbräu Helles Lager</div><div class="d">10 latas de 500 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;120</span></div></a></div></template><template id="tpl-hofbrau-session-lager"><div class="pc" data-cat="promos" data-pais="Alemania" data-p="120" data-o="2">
+<div class="imw"><a class="im" href="producto-hofbrau-session-lager.html"><img src="img/p/p05.webp" alt="Hofbräu Session Lager" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="hofbrau-session-lager" aria-label="Agregar Hofbräu Session Lager al pedido">+</button></div>
+<a class="bd" href="producto-hofbrau-session-lager.html"><div class="n">Hofbräu Session Lager</div><div class="d">10 latas de 500 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;120</span></div></a></div></template><template id="tpl-hofbrau-oktoberfestbier"><div class="pc" data-cat="promos" data-pais="Alemania" data-p="120" data-o="3">
+<div class="imw"><a class="im" href="producto-hofbrau-oktoberfestbier.html"><img src="img/p/p06.webp" alt="Hofbräu Oktoberfestbier" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="hofbrau-oktoberfestbier" aria-label="Agregar Hofbräu Oktoberfestbier al pedido">+</button></div>
+<a class="bd" href="producto-hofbrau-oktoberfestbier.html"><div class="n">Hofbräu Oktoberfestbier</div><div class="d">10 latas de 500 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;120</span></div></a></div></template><template id="tpl-hofbrau-oktoberfestbier-barril-5-l"><div class="pc" data-cat="promos" data-pais="Alemania" data-p="130" data-o="4">
+<div class="imw"><a class="im" href="producto-hofbrau-oktoberfestbier-barril-5-l.html"><img src="img/p/p07.webp" alt="Hofbräu Oktoberfestbier Barril 5 L" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="hofbrau-oktoberfestbier-barril-5-l" aria-label="Agregar Hofbräu Oktoberfestbier Barril 5 L al pedido">+</button></div>
+<a class="bd" href="producto-hofbrau-oktoberfestbier-barril-5-l.html"><div class="n">Hofbräu Oktoberfestbier Barril 5 L</div><div class="d">1 barril de 5 L + 1 chopp de 330 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;130</span></div></a></div></template><template id="tpl-modelo-especial"><div class="pc" data-cat="promos" data-pais="México" data-p="75" data-o="5">
+<div class="imw"><a class="im" href="producto-modelo-especial.html"><img src="img/p/p08.webp" alt="Modelo Especial" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="modelo-especial" aria-label="Agregar Modelo Especial al pedido">+</button></div>
+<a class="bd" href="producto-modelo-especial.html"><div class="n">Modelo Especial</div><div class="d">2 opciones · México</div>
+<div class="pr"><span>desde S/&nbsp;75</span></div></a></div></template><template id="tpl-red-stripe"><div class="pc" data-cat="promos" data-pais="Jamaica" data-p="125" data-o="6">
+<div class="imw"><a class="im" href="producto-red-stripe.html"><img src="img/p/p09.webp" alt="Red Stripe" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="red-stripe" aria-label="Agregar Red Stripe al pedido">+</button></div>
+<a class="bd" href="producto-red-stripe.html"><div class="n">Red Stripe</div><div class="d">12 botellas de 341 ml · Jamaica</div>
+<div class="pr"><span>S/&nbsp;125</span></div></a></div></template><template id="tpl-innis-gunn"><div class="pc" data-cat="promos" data-pais="Escocia" data-p="100" data-o="7">
+<div class="imw"><a class="im" href="producto-innis-gunn.html"><span class="tag y">Oferta</span><img src="img/p/p10.webp" alt="Innis &amp; Gunn" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="innis-gunn" aria-label="Agregar Innis &amp; Gunn al pedido">+</button></div>
+<a class="bd" href="producto-innis-gunn.html"><div class="n">Innis &amp; Gunn</div><div class="d">12 botellas de 330 ml · Escocia</div>
+<div class="pr"><span>S/&nbsp;100</span><s class="mu">S/&nbsp;115</s></div></a></div></template><template id="tpl-peroni-nastro-azzurro"><div class="pc" data-cat="promos" data-pais="Italia" data-p="95" data-o="8">
+<div class="imw"><a class="im" href="producto-peroni-nastro-azzurro.html"><img src="img/p/p11.webp" alt="Peroni Nastro Azzurro" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="peroni-nastro-azzurro" aria-label="Agregar Peroni Nastro Azzurro al pedido">+</button></div>
+<a class="bd" href="producto-peroni-nastro-azzurro.html"><div class="n">Peroni Nastro Azzurro</div><div class="d">12 botellas de 330 ml · Italia</div>
+<div class="pr"><span>S/&nbsp;95</span></div></a></div></template><template id="tpl-asahi-super-dry"><div class="pc" data-cat="promos" data-pais="Japón" data-p="148" data-o="9">
+<div class="imw"><a class="im" href="producto-asahi-super-dry.html"><span class="tag y">Regalo</span><img src="img/p/p12.webp" alt="Asahi Super Dry" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="asahi-super-dry" aria-label="Agregar Asahi Super Dry al pedido">+</button></div>
+<a class="bd" href="producto-asahi-super-dry.html"><div class="n">Asahi Super Dry</div><div class="d">16 botellas de 330 ml · Japón</div>
+<div class="pr"><span>S/&nbsp;148</span></div></a></div></template><template id="tpl-mahou-5-estrellas"><div class="pc" data-cat="promos" data-pais="España" data-p="99" data-o="10">
+<div class="imw"><a class="im" href="producto-mahou-5-estrellas.html"><span class="tag y">Regalo</span><img src="img/p/p13.webp" alt="Mahou 5 Estrellas" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="mahou-5-estrellas" aria-label="Agregar Mahou 5 Estrellas al pedido">+</button></div>
+<a class="bd" href="producto-mahou-5-estrellas.html"><div class="n">Mahou 5 Estrellas</div><div class="d">2 opciones · España</div>
+<div class="pr"><span>desde S/&nbsp;99</span></div></a></div></template><template id="tpl-cornet"><div class="pc" data-cat="promos" data-pais="Bélgica" data-p="150" data-o="11">
+<div class="imw"><a class="im" href="producto-cornet.html"><span class="tag y">Regalo</span><img src="img/p/p14.webp" alt="Cornet" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="cornet" aria-label="Agregar Cornet al pedido">+</button></div>
+<a class="bd" href="producto-cornet.html"><div class="n">Cornet</div><div class="d">10 botellas de 330 ml · Bélgica</div>
+<div class="pr"><span>S/&nbsp;150</span></div></a></div></template><template id="tpl-pack-hofbrau"><div class="pc" data-cat="packs" data-pais="Alemania" data-p="152" data-o="12">
+<div class="imw"><a class="im" href="producto-pack-hofbrau.html"><span class="tag y">Regalo</span><img src="img/p/p16.webp" alt="Pack Hofbräu" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-hofbrau" aria-label="Agregar Pack Hofbräu al pedido">+</button></div>
+<a class="bd" href="producto-pack-hofbrau.html"><div class="n">Pack Hofbräu</div><div class="d">14 cervezas variadas · Alemania</div>
+<div class="pr"><span>S/&nbsp;152</span></div></a></div></template><template id="tpl-pack-mundo"><div class="pc" data-cat="packs" data-pais="Varios países" data-p="110" data-o="13">
+<div class="imw"><a class="im" href="producto-pack-mundo.html"><img src="img/p/p17.webp" alt="Pack Mundo" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-mundo" aria-label="Agregar Pack Mundo al pedido">+</button></div>
+<a class="bd" href="producto-pack-mundo.html"><div class="n">Pack Mundo</div><div class="d">12 cervezas variadas · Varios países</div>
+<div class="pr"><span>S/&nbsp;110</span></div></a></div></template><template id="tpl-pack-paises"><div class="pc" data-cat="packs" data-pais="Varios países" data-p="145" data-o="14">
+<div class="imw"><a class="im" href="producto-pack-paises.html"><img src="img/p/p18.webp" alt="Pack Países" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-paises" aria-label="Agregar Pack Países al pedido">+</button></div>
+<a class="bd" href="producto-pack-paises.html"><div class="n">Pack Países</div><div class="d">16 cervezas variadas · Varios países</div>
+<div class="pr"><span>S/&nbsp;145</span></div></a></div></template><template id="tpl-pack-peruano"><div class="pc" data-cat="packs" data-pais="Perú" data-p="88" data-o="15">
+<div class="imw"><a class="im" href="producto-pack-peruano.html"><img src="img/p/p19.webp" alt="Pack Peruano" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-peruano" aria-label="Agregar Pack Peruano al pedido">+</button></div>
+<a class="bd" href="producto-pack-peruano.html"><div class="n">Pack Peruano</div><div class="d">7 cervezas artesanales variadas · Perú</div>
+<div class="pr"><span>S/&nbsp;88</span></div></a></div></template><template id="tpl-pack-americano"><div class="pc" data-cat="packs" data-pais="Estados Unidos" data-p="165" data-o="16">
+<div class="imw"><a class="im" href="producto-pack-americano.html"><img src="img/p/p20.webp" alt="Pack Americano" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-americano" aria-label="Agregar Pack Americano al pedido">+</button></div>
+<a class="bd" href="producto-pack-americano.html"><div class="n">Pack Americano</div><div class="d">10 cervezas variadas · Estados Unidos</div>
+<div class="pr"><span>S/&nbsp;165</span></div></a></div></template><template id="tpl-pack-aleman"><div class="pc" data-cat="packs" data-pais="Alemania" data-p="125" data-o="17">
+<div class="imw"><a class="im" href="producto-pack-aleman.html"><img src="img/p/p21.webp" alt="Pack Alemán" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-aleman" aria-label="Agregar Pack Alemán al pedido">+</button></div>
+<a class="bd" href="producto-pack-aleman.html"><div class="n">Pack Alemán</div><div class="d">12 cervezas variadas · Alemania</div>
+<div class="pr"><span>S/&nbsp;125</span></div></a></div></template><template id="tpl-pack-belga"><div class="pc" data-cat="packs" data-pais="Bélgica" data-p="140" data-o="18">
+<div class="imw"><a class="im" href="producto-pack-belga.html"><img src="img/p/p22.webp" alt="Pack Belga" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-belga" aria-label="Agregar Pack Belga al pedido">+</button></div>
+<a class="bd" href="producto-pack-belga.html"><div class="n">Pack Belga</div><div class="d">6 cervezas variadas · Bélgica</div>
+<div class="pr"><span>S/&nbsp;140</span></div></a></div></template><template id="tpl-pack-lager"><div class="pc" data-cat="packs" data-pais="Varios países" data-p="140" data-o="19">
+<div class="imw"><a class="im" href="producto-pack-lager.html"><img src="img/p/p23.webp" alt="Pack Lager" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-lager" aria-label="Agregar Pack Lager al pedido">+</button></div>
+<a class="bd" href="producto-pack-lager.html"><div class="n">Pack Lager</div><div class="d">24 cervezas variadas · Varios países</div>
+<div class="pr"><span>S/&nbsp;140</span></div></a></div></template><template id="tpl-pack-ipa"><div class="pc" data-cat="packs" data-pais="Varios países" data-p="149" data-o="20">
+<div class="imw"><a class="im" href="producto-pack-ipa.html"><img src="img/p/p24.webp" alt="Pack IPA" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-ipa" aria-label="Agregar Pack IPA al pedido">+</button></div>
+<a class="bd" href="producto-pack-ipa.html"><div class="n">Pack IPA</div><div class="d">10 cervezas variadas · Varios países</div>
+<div class="pr"><span>S/&nbsp;149</span></div></a></div></template><template id="tpl-pack-trigo"><div class="pc" data-cat="packs" data-pais="Varios países" data-p="140" data-o="21">
+<div class="imw"><a class="im" href="producto-pack-trigo.html"><img src="img/p/p25.webp" alt="Pack Trigo" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-trigo" aria-label="Agregar Pack Trigo al pedido">+</button></div>
+<a class="bd" href="producto-pack-trigo.html"><div class="n">Pack Trigo</div><div class="d">12 cervezas variadas · Varios países</div>
+<div class="pr"><span>S/&nbsp;140</span></div></a></div></template><template id="tpl-pack-sin-alcohol"><div class="pc" data-cat="packs" data-pais="Varios países" data-p="120" data-o="22">
+<div class="imw"><a class="im" href="producto-pack-sin-alcohol.html"><span class="tag">0,0 %</span><img src="img/p/p26.webp" alt="Pack Sin Alcohol" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-sin-alcohol" aria-label="Agregar Pack Sin Alcohol al pedido">+</button></div>
+<a class="bd" href="producto-pack-sin-alcohol.html"><div class="n">Pack Sin Alcohol</div><div class="d">20 cervezas variadas · Varios países</div>
+<div class="pr"><span>S/&nbsp;120</span></div></a></div></template><template id="tpl-hofbrau-500-ml-combinalas"><div class="pc" data-cat="cervezas" data-pais="Alemania" data-p="140" data-o="23">
+<div class="imw"><a class="im" href="producto-hofbrau-500-ml-combinalas.html"><img src="img/p/p28.webp" alt="Hofbräu 500 ml Combínalas" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="hofbrau-500-ml-combinalas" aria-label="Agregar Hofbräu 500 ml Combínalas al pedido">+</button></div>
+<a class="bd" href="producto-hofbrau-500-ml-combinalas.html"><div class="n">Hofbräu 500 ml Combínalas</div><div class="d">10 botellas de 500 ml + 1 vaso de 500 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;140</span></div></a></div></template><template id="tpl-guinness-draught"><div class="pc" data-cat="cervezas" data-pais="Irlanda" data-p="169" data-o="24">
+<div class="imw"><a class="im" href="producto-guinness-draught.html"><img src="img/p/p29.webp" alt="Guinness Draught" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="guinness-draught" aria-label="Agregar Guinness Draught al pedido">+</button></div>
+<a class="bd" href="producto-guinness-draught.html"><div class="n">Guinness Draught</div><div class="d">2 opciones · Irlanda</div>
+<div class="pr"><span>desde S/&nbsp;169</span></div></a></div></template><template id="tpl-blue-moon-belgian-white"><div class="pc" data-cat="cervezas" data-pais="Estados Unidos" data-p="159" data-o="25">
+<div class="imw"><a class="im" href="producto-blue-moon-belgian-white.html"><img src="img/p/p30.webp" alt="Blue Moon Belgian White" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="blue-moon-belgian-white" aria-label="Agregar Blue Moon Belgian White al pedido">+</button></div>
+<a class="bd" href="producto-blue-moon-belgian-white.html"><div class="n">Blue Moon Belgian White</div><div class="d">2 opciones · Estados Unidos</div>
+<div class="pr"><span>S/&nbsp;159</span></div></a></div></template><template id="tpl-lagunitas-ipa"><div class="pc" data-cat="cervezas" data-pais="Estados Unidos" data-p="169" data-o="26">
+<div class="imw"><a class="im" href="producto-lagunitas-ipa.html"><img src="img/p/p31.webp" alt="Lagunitas IPA" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="lagunitas-ipa" aria-label="Agregar Lagunitas IPA al pedido">+</button></div>
+<a class="bd" href="producto-lagunitas-ipa.html"><div class="n">Lagunitas IPA</div><div class="d">10 botellas de 330 ml · Estados Unidos</div>
+<div class="pr"><span>S/&nbsp;169</span></div></a></div></template><template id="tpl-sierra-nevada-combinalas"><div class="pc" data-cat="cervezas" data-pais="Estados Unidos" data-p="169" data-o="27">
+<div class="imw"><a class="im" href="producto-sierra-nevada-combinalas.html"><img src="img/p/p32.webp" alt="Sierra Nevada Combínalas" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="sierra-nevada-combinalas" aria-label="Agregar Sierra Nevada Combínalas al pedido">+</button></div>
+<a class="bd" href="producto-sierra-nevada-combinalas.html"><div class="n">Sierra Nevada Combínalas</div><div class="d">10 cervezas · Estados Unidos</div>
+<div class="pr"><span>S/&nbsp;169</span></div></a></div></template><template id="tpl-michelob-ultra"><div class="pc" data-cat="cervezas" data-pais="Estados Unidos" data-p="79.9" data-o="28">
+<div class="imw"><a class="im" href="producto-michelob-ultra.html"><img src="img/p/p33.webp" alt="Michelob Ultra" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="michelob-ultra" aria-label="Agregar Michelob Ultra al pedido">+</button></div>
+<a class="bd" href="producto-michelob-ultra.html"><div class="n">Michelob Ultra</div><div class="d">12 latas de 355 ml · Estados Unidos</div>
+<div class="pr"><span>S/&nbsp;79.90</span></div></a></div></template><template id="tpl-kunstmann-lager"><div class="pc" data-cat="cervezas" data-pais="Chile" data-p="130" data-o="29">
+<div class="imw"><a class="im" href="producto-kunstmann-lager.html"><img src="img/p/p34.webp" alt="Kunstmann Lager" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="kunstmann-lager" aria-label="Agregar Kunstmann Lager al pedido">+</button></div>
+<a class="bd" href="producto-kunstmann-lager.html"><div class="n">Kunstmann Lager</div><div class="d">12 botellas de 330 ml · Chile</div>
+<div class="pr"><span>S/&nbsp;130</span></div></a></div></template><template id="tpl-kunstmann-gran-torobayo"><div class="pc" data-cat="cervezas" data-pais="Chile" data-p="80" data-o="30">
+<div class="imw"><a class="im" href="producto-kunstmann-gran-torobayo.html"><img src="img/p/p35.webp" alt="Kunstmann Gran Torobayo" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="kunstmann-gran-torobayo" aria-label="Agregar Kunstmann Gran Torobayo al pedido">+</button></div>
+<a class="bd" href="producto-kunstmann-gran-torobayo.html"><div class="n">Kunstmann Gran Torobayo</div><div class="d">4 botellas de 500 ml · Chile</div>
+<div class="pr"><span>S/&nbsp;80</span></div></a></div></template><template id="tpl-presidente"><div class="pc" data-cat="cervezas" data-pais="República Dominicana" data-p="122" data-o="31">
+<div class="imw"><a class="im" href="producto-presidente.html"><img src="img/p/p36.webp" alt="Presidente" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="presidente" aria-label="Agregar Presidente al pedido">+</button></div>
+<a class="bd" href="producto-presidente.html"><div class="n">Presidente</div><div class="d">12 botellas de 355 ml · República Dominicana</div>
+<div class="pr"><span>S/&nbsp;122</span></div></a></div></template><template id="tpl-dos-equis-xx-lager-especial"><div class="pc" data-cat="cervezas" data-pais="México" data-p="122" data-o="32">
+<div class="imw"><a class="im" href="producto-dos-equis-xx-lager-especial.html"><img src="img/p/p37.webp" alt="Dos Equis XX Lager Especial" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="dos-equis-xx-lager-especial" aria-label="Agregar Dos Equis XX Lager Especial al pedido">+</button></div>
+<a class="bd" href="producto-dos-equis-xx-lager-especial.html"><div class="n">Dos Equis XX Lager Especial</div><div class="d">12 botellas de 355 ml · México</div>
+<div class="pr"><span>S/&nbsp;122</span></div></a></div></template><template id="tpl-baltika"><div class="pc" data-cat="cervezas" data-pais="Rusia" data-p="110" data-o="33">
+<div class="imw"><a class="im" href="producto-baltika.html"><img src="img/p/p38.webp" alt="Baltika" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="baltika" aria-label="Agregar Baltika al pedido">+</button></div>
+<a class="bd" href="producto-baltika.html"><div class="n">Baltika</div><div class="d">10 latas de 450 ml · Rusia</div>
+<div class="pr"><span>S/&nbsp;110</span></div></a></div></template><template id="tpl-hollandia-premium"><div class="pc" data-cat="cervezas" data-pais="Países Bajos" data-p="105" data-o="34">
+<div class="imw"><a class="im" href="producto-hollandia-premium.html"><img src="img/p/p39.webp" alt="Hollandia Premium" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="hollandia-premium" aria-label="Agregar Hollandia Premium al pedido">+</button></div>
+<a class="bd" href="producto-hollandia-premium.html"><div class="n">Hollandia Premium</div><div class="d">24 latas de 330 ml · Países Bajos</div>
+<div class="pr"><span>S/&nbsp;105</span></div></a></div></template><template id="tpl-estrella-damm"><div class="pc" data-cat="cervezas" data-pais="España" data-p="119" data-o="35">
+<div class="imw"><a class="im" href="producto-estrella-damm.html"><img src="img/p/p40.webp" alt="Estrella Damm" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="estrella-damm" aria-label="Agregar Estrella Damm al pedido">+</button></div>
+<a class="bd" href="producto-estrella-damm.html"><div class="n">Estrella Damm</div><div class="d">2 opciones · España</div>
+<div class="pr"><span>desde S/&nbsp;119</span></div></a></div></template><template id="tpl-daura-damm-gluten-free"><div class="pc" data-cat="cervezas" data-pais="España" data-p="170" data-o="36">
+<div class="imw"><a class="im" href="producto-daura-damm-gluten-free.html"><img src="img/p/p41.webp" alt="Daura Damm Gluten Free" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="daura-damm-gluten-free" aria-label="Agregar Daura Damm Gluten Free al pedido">+</button></div>
+<a class="bd" href="producto-daura-damm-gluten-free.html"><div class="n">Daura Damm Gluten Free</div><div class="d">24 botellas de 330 ml · España</div>
+<div class="pr"><span>S/&nbsp;170</span></div></a></div></template><template id="tpl-inedit-damm"><div class="pc" data-cat="cervezas" data-pais="España" data-p="153" data-o="37">
+<div class="imw"><a class="im" href="producto-inedit-damm.html"><img src="img/p/p42.webp" alt="Inedit Damm" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="inedit-damm" aria-label="Agregar Inedit Damm al pedido">+</button></div>
+<a class="bd" href="producto-inedit-damm.html"><div class="n">Inedit Damm</div><div class="d">12 botellas de 330 ml · España</div>
+<div class="pr"><span>S/&nbsp;153</span></div></a></div></template><template id="tpl-schofferhofer-grapefruit"><div class="pc" data-cat="cervezas" data-pais="Alemania" data-p="155" data-o="38">
+<div class="imw"><a class="im" href="producto-schofferhofer-grapefruit.html"><img src="img/p/p43.webp" alt="Schöfferhofer Grapefruit" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="schofferhofer-grapefruit" aria-label="Agregar Schöfferhofer Grapefruit al pedido">+</button></div>
+<a class="bd" href="producto-schofferhofer-grapefruit.html"><div class="n">Schöfferhofer Grapefruit</div><div class="d">24 botellas de 330 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;155</span></div></a></div></template><template id="tpl-sapporo-premium"><div class="pc" data-cat="cervezas" data-pais="Japón" data-p="159" data-o="39">
+<div class="imw"><a class="im" href="producto-sapporo-premium.html"><img src="img/p/p44.webp" alt="Sapporo Premium" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="sapporo-premium" aria-label="Agregar Sapporo Premium al pedido">+</button></div>
+<a class="bd" href="producto-sapporo-premium.html"><div class="n">Sapporo Premium</div><div class="d">12 latas de 355 ml · Japón</div>
+<div class="pr"><span>S/&nbsp;159</span></div></a></div></template><template id="tpl-sapporo-reserve-black"><div class="pc" data-cat="cervezas" data-pais="Japón" data-p="102" data-o="40">
+<div class="imw"><a class="im" href="producto-sapporo-reserve-black.html"><img src="img/p/p45.webp" alt="Sapporo Reserve / Black" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="sapporo-reserve-black" aria-label="Agregar Sapporo Reserve / Black al pedido">+</button></div>
+<a class="bd" href="producto-sapporo-reserve-black.html"><div class="n">Sapporo Reserve / Black</div><div class="d">2 opciones · Japón</div>
+<div class="pr"><span>desde S/&nbsp;102</span></div></a></div></template><template id="tpl-benediktiner-combinalas"><div class="pc" data-cat="cervezas" data-pais="Alemania" data-p="125" data-o="41">
+<div class="imw"><a class="im" href="producto-benediktiner-combinalas.html"><img src="img/p/p46.webp" alt="Benediktiner Combínalas" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="benediktiner-combinalas" aria-label="Agregar Benediktiner Combínalas al pedido">+</button></div>
+<a class="bd" href="producto-benediktiner-combinalas.html"><div class="n">Benediktiner Combínalas</div><div class="d">10 latas de 500 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;125</span></div></a></div></template><template id="tpl-benediktiner-dunkel"><div class="pc" data-cat="cervezas" data-pais="Alemania" data-p="135" data-o="42">
+<div class="imw"><a class="im" href="producto-benediktiner-dunkel.html"><span class="tag y">Regalo</span><img src="img/p/p47.webp" alt="Benediktiner Dunkel" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="benediktiner-dunkel" aria-label="Agregar Benediktiner Dunkel al pedido">+</button></div>
+<a class="bd" href="producto-benediktiner-dunkel.html"><div class="n">Benediktiner Dunkel</div><div class="d">10 latas de 500 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;135</span></div></a></div></template><template id="tpl-bitburger"><div class="pc" data-cat="cervezas" data-pais="Alemania" data-p="99" data-o="43">
+<div class="imw"><a class="im" href="producto-bitburger.html"><img src="img/p/p48.webp" alt="Bitburger" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="bitburger" aria-label="Agregar Bitburger al pedido">+</button></div>
+<a class="bd" href="producto-bitburger.html"><div class="n">Bitburger</div><div class="d">12 latas de 330 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;99</span></div></a></div></template><template id="tpl-bitburger-premium-pils-barril-5-l"><div class="pc" data-cat="cervezas" data-pais="Alemania" data-p="132" data-o="44">
+<div class="imw"><a class="im" href="producto-bitburger-premium-pils-barril-5-l.html"><img src="img/p/p49.webp" alt="Bitburger Premium Pils Barril 5 L" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="bitburger-premium-pils-barril-5-l" aria-label="Agregar Bitburger Premium Pils Barril 5 L al pedido">+</button></div>
+<a class="bd" href="producto-bitburger-premium-pils-barril-5-l.html"><div class="n">Bitburger Premium Pils Barril 5 L</div><div class="d">1 barril de 5 L · Alemania</div>
+<div class="pr"><span>S/&nbsp;132</span></div></a></div></template><template id="tpl-crew-republic-combinalas"><div class="pc" data-cat="cervezas" data-pais="Alemania" data-p="132" data-o="45">
+<div class="imw"><a class="im" href="producto-crew-republic-combinalas.html"><img src="img/p/p50.webp" alt="Crew Republic Combínalas" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="crew-republic-combinalas" aria-label="Agregar Crew Republic Combínalas al pedido">+</button></div>
+<a class="bd" href="producto-crew-republic-combinalas.html"><div class="n">Crew Republic Combínalas</div><div class="d">10 latas de 330 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;132</span></div></a></div></template><template id="tpl-heineken"><div class="pc" data-cat="cervezas" data-pais="Países Bajos" data-p="112" data-o="46">
+<div class="imw"><a class="im" href="producto-heineken.html"><img src="img/p/p51.webp" alt="Heineken" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="heineken" aria-label="Agregar Heineken al pedido">+</button></div>
+<a class="bd" href="producto-heineken.html"><div class="n">Heineken</div><div class="d">2 opciones · Países Bajos</div>
+<div class="pr"><span>desde S/&nbsp;112</span></div></a></div></template><template id="tpl-pack-lindemans"><div class="pc" data-cat="cervezas" data-pais="Bélgica" data-p="124" data-o="47">
+<div class="imw"><a class="im" href="producto-pack-lindemans.html"><img src="img/p/p52.webp" alt="Pack Lindemans" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-lindemans" aria-label="Agregar Pack Lindemans al pedido">+</button></div>
+<a class="bd" href="producto-pack-lindemans.html"><div class="n">Pack Lindemans</div><div class="d">6 botellas de 250 ml · Bélgica</div>
+<div class="pr"><span>S/&nbsp;124</span></div></a></div></template><template id="tpl-mix-belga"><div class="pc" data-cat="cervezas" data-pais="Bélgica" data-p="115" data-o="48">
+<div class="imw"><a class="im" href="producto-mix-belga.html"><img src="img/p/p53.webp" alt="Mix Belga" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="mix-belga" aria-label="Agregar Mix Belga al pedido">+</button></div>
+<a class="bd" href="producto-mix-belga.html"><div class="n">Mix Belga</div><div class="d">4 opciones · Bélgica</div>
+<div class="pr"><span>desde S/&nbsp;115</span></div></a></div></template><template id="tpl-pack-servus"><div class="pc" data-cat="cervezas" data-pais="Perú" data-p="60" data-o="49">
+<div class="imw"><a class="im" href="producto-pack-servus.html"><img src="img/p/p54.webp" alt="Pack Servus" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-servus" aria-label="Agregar Pack Servus al pedido">+</button></div>
+<a class="bd" href="producto-pack-servus.html"><div class="n">Pack Servus</div><div class="d">6 botellas de 330 ml · Perú</div>
+<div class="pr"><span>S/&nbsp;60</span></div></a></div></template><template id="tpl-edelmann"><div class="pc" data-cat="cervezas" data-pais="Perú" data-p="50" data-o="50">
+<div class="imw"><a class="im" href="producto-edelmann.html"><img src="img/p/p55.webp" alt="Edelmann" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="edelmann" aria-label="Agregar Edelmann al pedido">+</button></div>
+<a class="bd" href="producto-edelmann.html"><div class="n">Edelmann</div><div class="d">4 botellas de 330 ml · Perú</div>
+<div class="pr"><span>S/&nbsp;50</span></div></a></div></template><template id="tpl-patriota"><div class="pc" data-cat="cervezas" data-pais="Perú" data-p="69" data-o="51">
+<div class="imw"><a class="im" href="producto-patriota.html"><span class="tag y">Regalo</span><img src="img/p/p56.webp" alt="Patriota" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="patriota" aria-label="Agregar Patriota al pedido">+</button></div>
+<a class="bd" href="producto-patriota.html"><div class="n">Patriota</div><div class="d">8 botellas de 355 ml (2 de cada variedad) · Perú</div>
+<div class="pr"><span>S/&nbsp;69</span></div></a></div></template><template id="tpl-jack-vled-co-mix"><div class="pc" data-cat="cervezas" data-pais="Perú" data-p="52" data-o="52">
+<div class="imw"><a class="im" href="producto-jack-vled-co-mix.html"><img src="img/p/p57.webp" alt="Jack Vled &amp; Co Mix" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="jack-vled-co-mix" aria-label="Agregar Jack Vled &amp; Co Mix al pedido">+</button></div>
+<a class="bd" href="producto-jack-vled-co-mix.html"><div class="n">Jack Vled &amp; Co Mix</div><div class="d">4 latas de 355 ml + 6 posavasos · Perú</div>
+<div class="pr"><span>S/&nbsp;52</span></div></a></div></template><template id="tpl-the-good-cider-apple"><div class="pc" data-cat="cervezas" data-pais="España" data-p="105" data-o="53">
+<div class="imw"><a class="im" href="producto-the-good-cider-apple.html"><img src="img/p/p63.webp" alt="The Good Cider Apple" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="the-good-cider-apple" aria-label="Agregar The Good Cider Apple al pedido">+</button></div>
+<a class="bd" href="producto-the-good-cider-apple.html"><div class="n">The Good Cider Apple</div><div class="d">12 botellas de 330 ml · España</div>
+<div class="pr"><span>S/&nbsp;105</span></div></a></div></template><template id="tpl-kunstmann-lager-sin-alcohol"><div class="pc" data-cat="sin-alcohol" data-pais="Chile" data-p="130" data-o="54">
+<div class="imw"><a class="im" href="producto-kunstmann-lager-sin-alcohol.html"><span class="tag">0,0 %</span><img src="img/p/p58.webp" alt="Kunstmann Lager Sin Alcohol" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="kunstmann-lager-sin-alcohol" aria-label="Agregar Kunstmann Lager Sin Alcohol al pedido">+</button></div>
+<a class="bd" href="producto-kunstmann-lager-sin-alcohol.html"><div class="n">Kunstmann Lager Sin Alcohol</div><div class="d">12 botellas de 330 ml · Chile</div>
+<div class="pr"><span>S/&nbsp;130</span></div></a></div></template><template id="tpl-free-damm-sin-alcohol"><div class="pc" data-cat="sin-alcohol" data-pais="España" data-p="105" data-o="55">
+<div class="imw"><a class="im" href="producto-free-damm-sin-alcohol.html"><span class="tag">0,0 %</span><img src="img/p/p59.webp" alt="Free Damm Sin Alcohol" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="free-damm-sin-alcohol" aria-label="Agregar Free Damm Sin Alcohol al pedido">+</button></div>
+<a class="bd" href="producto-free-damm-sin-alcohol.html"><div class="n">Free Damm Sin Alcohol</div><div class="d">24 latas o botellas · España</div>
+<div class="pr"><span>S/&nbsp;105</span></div></a></div></template><template id="tpl-heineken-0-0"><div class="pc" data-cat="sin-alcohol" data-pais="Países Bajos" data-p="60" data-o="56">
+<div class="imw"><a class="im" href="producto-heineken-0-0.html"><span class="tag">0,0 %</span><img src="img/p/p60.webp" alt="Heineken 0.0" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="heineken-0-0" aria-label="Agregar Heineken 0.0 al pedido">+</button></div>
+<a class="bd" href="producto-heineken-0-0.html"><div class="n">Heineken 0.0</div><div class="d">2 opciones · Países Bajos</div>
+<div class="pr"><span>desde S/&nbsp;60</span></div></a></div></template><template id="tpl-erdinger-sin-alcohol"><div class="pc" data-cat="sin-alcohol" data-pais="Alemania" data-p="108" data-o="57">
+<div class="imw"><a class="im" href="producto-erdinger-sin-alcohol.html"><span class="tag">0,0 %</span><img src="img/p/p61.webp" alt="Erdinger Sin Alcohol" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="erdinger-sin-alcohol" aria-label="Agregar Erdinger Sin Alcohol al pedido">+</button></div>
+<a class="bd" href="producto-erdinger-sin-alcohol.html"><div class="n">Erdinger Sin Alcohol</div><div class="d">10 botellas de 330 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;108</span></div></a></div></template><template id="tpl-estrella-damm-0-0"><div class="pc" data-cat="sin-alcohol" data-pais="España" data-p="119" data-o="58">
+<div class="imw"><a class="im" href="producto-estrella-damm-0-0.html"><span class="tag">0,0 %</span><img src="img/p/p62.webp" alt="Estrella Damm 0.0" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="estrella-damm-0-0" aria-label="Agregar Estrella Damm 0.0 al pedido">+</button></div>
+<a class="bd" href="producto-estrella-damm-0-0.html"><div class="n">Estrella Damm 0.0</div><div class="d">24 botellas de 330 ml · España</div>
+<div class="pr"><span>S/&nbsp;119</span></div></a></div></template><template id="tpl-giftbox-hielera-hb-300"><div class="pc" data-cat="gift" data-pais="Alemania" data-p="200" data-o="59">
+<div class="imw"><a class="im" href="producto-giftbox-hielera-hb-300.html"><img src="img/p/p65.webp" alt="Giftbox Hielera HB 300" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="giftbox-hielera-hb-300" aria-label="Agregar Giftbox Hielera HB 300 al pedido">+</button></div>
+<a class="bd" href="producto-giftbox-hielera-hb-300.html"><div class="n">Giftbox Hielera HB 300</div><div class="d">12 botellas Hofbräu + hielera · Alemania</div>
+<div class="pr"><span>S/&nbsp;200</span></div></a></div></template><template id="tpl-giftbox-hb-330-ml"><div class="pc" data-cat="gift" data-pais="Alemania" data-p="55" data-o="60">
+<div class="imw"><a class="im" href="producto-giftbox-hb-330-ml.html"><span class="tag y">Regalo</span><img src="img/p/p66.webp" alt="Giftbox HB 330 ml" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="giftbox-hb-330-ml" aria-label="Agregar Giftbox HB 330 ml al pedido">+</button></div>
+<a class="bd" href="producto-giftbox-hb-330-ml.html"><div class="n">Giftbox HB 330 ml</div><div class="d">4 botellas de 330 ml · Alemania</div>
+<div class="pr"><span>S/&nbsp;55</span></div></a></div></template><template id="tpl-pack-duvel-citra"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="50" data-o="61">
+<div class="imw"><a class="im" href="producto-pack-duvel-citra.html"><span class="tag y">Regalo</span><img src="img/p/p67.webp" alt="Pack Duvel Citra" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-duvel-citra" aria-label="Agregar Pack Duvel Citra al pedido">+</button></div>
+<a class="bd" href="producto-pack-duvel-citra.html"><div class="n">Pack Duvel Citra</div><div class="d">2 botellas · Bélgica</div>
+<div class="pr"><span>S/&nbsp;50</span></div></a></div></template><template id="tpl-pack-duvel-cashmere"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="50" data-o="62">
+<div class="imw"><a class="im" href="producto-pack-duvel-cashmere.html"><img src="img/p/p68.webp" alt="Pack Duvel Cashmere" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-duvel-cashmere" aria-label="Agregar Pack Duvel Cashmere al pedido">+</button></div>
+<a class="bd" href="producto-pack-duvel-cashmere.html"><div class="n">Pack Duvel Cashmere</div><div class="d">2 botellas + 1 copa original · Bélgica</div>
+<div class="pr"><span>S/&nbsp;50</span></div></a></div></template><template id="tpl-pack-duvel-4-1"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="85" data-o="63">
+<div class="imw"><a class="im" href="producto-pack-duvel-4-1.html"><img src="img/p/p69.webp" alt="Pack Duvel 4+1" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-duvel-4-1" aria-label="Agregar Pack Duvel 4+1 al pedido">+</button></div>
+<a class="bd" href="producto-pack-duvel-4-1.html"><div class="n">Pack Duvel 4+1</div><div class="d">4 Duvel de 330 ml + 1 copa original · Bélgica</div>
+<div class="pr"><span>S/&nbsp;85</span></div></a></div></template><template id="tpl-liefmans-fruitesse"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="75" data-o="64">
+<div class="imw"><a class="im" href="producto-liefmans-fruitesse.html"><span class="tag y">Regalo</span><img src="img/p/p70.webp" alt="Liefmans Fruitesse" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="liefmans-fruitesse" aria-label="Agregar Liefmans Fruitesse al pedido">+</button></div>
+<a class="bd" href="producto-liefmans-fruitesse.html"><div class="n">Liefmans Fruitesse</div><div class="d">4 botellas de 250 ml · Bélgica</div>
+<div class="pr"><span>S/&nbsp;75</span></div></a></div></template><template id="tpl-pack-la-chouffe"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="75" data-o="65">
+<div class="imw"><a class="im" href="producto-pack-la-chouffe.html"><img src="img/p/p71.webp" alt="Pack La Chouffe" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-la-chouffe" aria-label="Agregar Pack La Chouffe al pedido">+</button></div>
+<a class="bd" href="producto-pack-la-chouffe.html"><div class="n">Pack La Chouffe</div><div class="d">3 botellas de 330 ml + 1 copa La Chouffe · Bélgica</div>
+<div class="pr"><span>S/&nbsp;75</span></div></a></div></template><template id="tpl-pack-la-chouffe-mix"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="78" data-o="66">
+<div class="imw"><a class="im" href="producto-pack-la-chouffe-mix.html"><img src="img/p/p72.webp" alt="Pack La Chouffe Mix" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-la-chouffe-mix" aria-label="Agregar Pack La Chouffe Mix al pedido">+</button></div>
+<a class="bd" href="producto-pack-la-chouffe-mix.html"><div class="n">Pack La Chouffe Mix</div><div class="d">3 botellas de 330 ml + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;78</span></div></a></div></template><template id="tpl-pack-la-chouffe-mix-cherry"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="78" data-o="67">
+<div class="imw"><a class="im" href="producto-pack-la-chouffe-mix-cherry.html"><img src="img/p/p73.webp" alt="Pack La Chouffe Mix Cherry" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-la-chouffe-mix-cherry" aria-label="Agregar Pack La Chouffe Mix Cherry al pedido">+</button></div>
+<a class="bd" href="producto-pack-la-chouffe-mix-cherry.html"><div class="n">Pack La Chouffe Mix Cherry</div><div class="d">3 botellas de 330 ml + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;78</span></div></a></div></template><template id="tpl-pack-la-chouffe-discovery"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="99" data-o="68">
+<div class="imw"><a class="im" href="producto-pack-la-chouffe-discovery.html"><img src="img/p/p74.webp" alt="Pack La Chouffe Discovery" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-la-chouffe-discovery" aria-label="Agregar Pack La Chouffe Discovery al pedido">+</button></div>
+<a class="bd" href="producto-pack-la-chouffe-discovery.html"><div class="n">Pack La Chouffe Discovery</div><div class="d">4 botellas variadas + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;99</span></div></a></div></template><template id="tpl-pack-gouden-carolus"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="110" data-o="69">
+<div class="imw"><a class="im" href="producto-pack-gouden-carolus.html"><img src="img/p/p75.webp" alt="Pack Gouden Carolus" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-gouden-carolus" aria-label="Agregar Pack Gouden Carolus al pedido">+</button></div>
+<a class="bd" href="producto-pack-gouden-carolus.html"><div class="n">Pack Gouden Carolus</div><div class="d">4 cervezas variadas + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;110</span></div></a></div></template><template id="tpl-pack-petrus-divine-box"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="118" data-o="70">
+<div class="imw"><a class="im" href="producto-pack-petrus-divine-box.html"><img src="img/p/p76.webp" alt="Pack Petrus Divine Box" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-petrus-divine-box" aria-label="Agregar Pack Petrus Divine Box al pedido">+</button></div>
+<a class="bd" href="producto-pack-petrus-divine-box.html"><div class="n">Pack Petrus Divine Box</div><div class="d">6 botellas variadas · Bélgica</div>
+<div class="pr"><span>S/&nbsp;118</span></div></a></div></template><template id="tpl-giftpack-lupulus"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="120" data-o="71">
+<div class="imw"><a class="im" href="producto-giftpack-lupulus.html"><img src="img/p/p77.webp" alt="Giftpack Lupulus" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="giftpack-lupulus" aria-label="Agregar Giftpack Lupulus al pedido">+</button></div>
+<a class="bd" href="producto-giftpack-lupulus.html"><div class="n">Giftpack Lupulus</div><div class="d">4 botellas de 330 ml + 1 copa original · Bélgica</div>
+<div class="pr"><span>S/&nbsp;120</span></div></a></div></template><template id="tpl-pack-averbode"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="125" data-o="72">
+<div class="imw"><a class="im" href="producto-pack-averbode.html"><img src="img/p/p78.webp" alt="Pack Averbode" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-averbode" aria-label="Agregar Pack Averbode al pedido">+</button></div>
+<a class="bd" href="producto-pack-averbode.html"><div class="n">Pack Averbode</div><div class="d">4 cervezas variadas + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;125</span></div></a></div></template><template id="tpl-giftpack-la-guillotine"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="125" data-o="73">
+<div class="imw"><a class="im" href="producto-giftpack-la-guillotine.html"><img src="img/p/p79.webp" alt="Giftpack La Guillotine" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="giftpack-la-guillotine" aria-label="Agregar Giftpack La Guillotine al pedido">+</button></div>
+<a class="bd" href="producto-giftpack-la-guillotine.html"><div class="n">Giftpack La Guillotine</div><div class="d">4 botellas de 330 ml + 1 copa de 330 ml · Bélgica</div>
+<div class="pr"><span>S/&nbsp;125</span></div></a></div></template><template id="tpl-delirium-christmas"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="135" data-o="74">
+<div class="imw"><a class="im" href="producto-delirium-christmas.html"><span class="tag y">Regalo</span><img src="img/p/p80.webp" alt="Delirium Christmas" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="delirium-christmas" aria-label="Agregar Delirium Christmas al pedido">+</button></div>
+<a class="bd" href="producto-delirium-christmas.html"><div class="n">Delirium Christmas</div><div class="d">4 botellas de 330 ml · Bélgica</div>
+<div class="pr"><span>S/&nbsp;135</span></div></a></div></template><template id="tpl-pack-delirium-4-1"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="137" data-o="75">
+<div class="imw"><a class="im" href="producto-pack-delirium-4-1.html"><img src="img/p/p81.webp" alt="Pack Delirium 4+1" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-delirium-4-1" aria-label="Agregar Pack Delirium 4+1 al pedido">+</button></div>
+<a class="bd" href="producto-pack-delirium-4-1.html"><div class="n">Pack Delirium 4+1</div><div class="d">4 botellas de 330 ml + 1 copa Delirium · Bélgica</div>
+<div class="pr"><span>S/&nbsp;137</span></div></a></div></template><template id="tpl-pack-delirium-mix"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="137" data-o="76">
+<div class="imw"><a class="im" href="producto-pack-delirium-mix.html"><img src="img/p/p82.webp" alt="Pack Delirium Mix" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-delirium-mix" aria-label="Agregar Pack Delirium Mix al pedido">+</button></div>
+<a class="bd" href="producto-pack-delirium-mix.html"><div class="n">Pack Delirium Mix</div><div class="d">4 botellas de 330 ml + 1 copa Delirium · Bélgica</div>
+<div class="pr"><span>S/&nbsp;137</span></div></a></div></template><template id="tpl-pack-westmalle"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="76" data-o="77">
+<div class="imw"><a class="im" href="producto-pack-westmalle.html"><img src="img/p/p83.webp" alt="Pack Westmalle" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-westmalle" aria-label="Agregar Pack Westmalle al pedido">+</button></div>
+<a class="bd" href="producto-pack-westmalle.html"><div class="n">Pack Westmalle</div><div class="d">2 botellas de 330 ml + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;76</span></div></a></div></template><template id="tpl-cuvee-des-trolls"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="125" data-o="78">
+<div class="imw"><a class="im" href="producto-cuvee-des-trolls.html"><span class="tag y">Regalo</span><img src="img/p/p84.webp" alt="Cuvée des Trolls" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="cuvee-des-trolls" aria-label="Agregar Cuvée des Trolls al pedido">+</button></div>
+<a class="bd" href="producto-cuvee-des-trolls.html"><div class="n">Cuvée des Trolls</div><div class="d">5 botellas de 330 ml · Bélgica</div>
+<div class="pr"><span>S/&nbsp;125</span></div></a></div></template><template id="tpl-pack-lefebvre"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="115" data-o="79">
+<div class="imw"><a class="im" href="producto-pack-lefebvre.html"><img src="img/p/p85.webp" alt="Pack Lefebvre" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-lefebvre" aria-label="Agregar Pack Lefebvre al pedido">+</button></div>
+<a class="bd" href="producto-pack-lefebvre.html"><div class="n">Pack Lefebvre</div><div class="d">3 botellas de 330 ml + 1 lata de 500 ml + 1 copa original · Bélgica</div>
+<div class="pr"><span>S/&nbsp;115</span></div></a></div></template><template id="tpl-sapporo-con-hielera"><div class="pc" data-cat="gift" data-pais="Japón" data-p="169" data-o="80">
+<div class="imw"><a class="im" href="producto-sapporo-con-hielera.html"><img src="img/p/p86.webp" alt="Sapporo con Hielera" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="sapporo-con-hielera" aria-label="Agregar Sapporo con Hielera al pedido">+</button></div>
+<a class="bd" href="producto-sapporo-con-hielera.html"><div class="n">Sapporo con Hielera</div><div class="d">6 botellas de 335 ml + 1 vaso original + hielera · Japón</div>
+<div class="pr"><span>S/&nbsp;169</span></div></a></div></template><template id="tpl-pack-floris"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="170" data-o="81">
+<div class="imw"><a class="im" href="producto-pack-floris.html"><img src="img/p/p87.webp" alt="Pack Floris" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-floris" aria-label="Agregar Pack Floris al pedido">+</button></div>
+<a class="bd" href="producto-pack-floris.html"><div class="n">Pack Floris</div><div class="d">6 botellas variadas + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;170</span></div></a></div></template><template id="tpl-pack-belgian-beer-box"><div class="pc" data-cat="gift" data-pais="Bélgica" data-p="180" data-o="82">
+<div class="imw"><a class="im" href="producto-pack-belgian-beer-box.html"><img src="img/p/p88.webp" alt="Pack Belgian Beer Box" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="pack-belgian-beer-box" aria-label="Agregar Pack Belgian Beer Box al pedido">+</button></div>
+<a class="bd" href="producto-pack-belgian-beer-box.html"><div class="n">Pack Belgian Beer Box</div><div class="d">6 cervezas variadas + 1 copa · Bélgica</div>
+<div class="pr"><span>S/&nbsp;180</span></div></a></div></template><template id="tpl-vasos-originales-hb"><div class="pc" data-cat="merch" data-pais="Alemania" data-p="20" data-o="83">
+<div class="imw"><a class="im" href="producto-vasos-originales-hb.html"><img src="img/p/p90.webp" alt="Vasos originales HB" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="vasos-originales-hb" aria-label="Agregar Vasos originales HB al pedido">+</button></div>
+<a class="bd" href="producto-vasos-originales-hb.html"><div class="n">Vasos originales HB</div><div class="d">4 opciones · Alemania</div>
+<div class="pr"><span>desde S/&nbsp;20</span></div></a></div></template><template id="tpl-mugs-y-chopps-hb-originales"><div class="pc" data-cat="merch" data-pais="Alemania" data-p="25" data-o="84">
+<div class="imw"><a class="im" href="producto-mugs-y-chopps-hb-originales.html"><img src="img/p/p91.webp" alt="Mugs y chopps HB originales" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="mugs-y-chopps-hb-originales" aria-label="Agregar Mugs y chopps HB originales al pedido">+</button></div>
+<a class="bd" href="producto-mugs-y-chopps-hb-originales.html"><div class="n">Mugs y chopps HB originales</div><div class="d">5 opciones · Alemania</div>
+<div class="pr"><span>desde S/&nbsp;25</span></div></a></div></template><template id="tpl-copas-originales"><div class="pc" data-cat="merch" data-pais="Bélgica" data-p="20" data-o="85">
+<div class="imw"><a class="im" href="producto-copas-originales.html"><img src="img/p/p92.webp" alt="Copas originales" loading="lazy" width="900" height="716"></a>
+<button class="add" data-add="copas-originales" aria-label="Agregar Copas originales al pedido">+</button></div>
+<a class="bd" href="producto-copas-originales.html"><div class="n">Copas originales</div><div class="d">6 opciones · Bélgica</div>
+<div class="pr"><span>desde S/&nbsp;20</span></div></a></div></template></main><footer class="foot"><div class="wrap"><div class="cols">
+<div><img src="img/logo.png" alt="Premium Beers" style="height:84px;width:auto;margin-bottom:18px"><p class="h3">Cervezas importadas y artesanales a tu puerta.</p>
+<a class="btn wa" style="margin-top:20px;display:inline-flex" href="https://wa.me/51983968434?text=Hola%20Premium%20Beers%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>983 968 434</a></div>
+<div><h5>Tienda</h5><a href="tienda.html#promos">Promos</a><a href="tienda.html#packs">Packs variados</a><a href="tienda.html#cervezas">Nuestras cervezas</a></div>
+<div><h5>Más</h5><a href="tienda.html#sin-alcohol">Sin alcohol</a><a href="tienda.html#gift">Gift packs</a><a href="tienda.html#merch">Copas y vasos</a></div>
+<div><h5>Ayuda</h5><a href="como-comprar.html">Cómo comprar</a><a href="como-comprar.html#pago">Pago</a><a href="como-comprar.html#delivery">Delivery</a><a href="pedido.html">Tu pedido</a></div>
+</div><div class="legal"><span>© 2026 Premium Beers Authority · Precios del catálogo de septiembre 2026, sujetos a stock.</span><b style="color:var(--am)">TOMAR BEBIDAS ALCOHÓLICAS EN EXCESO ES DAÑINO</b></div></div></footer><div class="ov"></div>
+<div class="mob" aria-label="Menú"><div class="mh"><img src="img/logo.png" alt="Premium Beers" style="height:44px;width:auto"><button data-close aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<details open><summary>Tienda</summary><a class="ml" href="tienda.html#todos">Todo el catálogo</a><a class="ml" href="tienda.html#promos">Promos</a><a class="ml" href="tienda.html#packs">Packs variados</a><a class="ml" href="tienda.html#cervezas">Nuestras cervezas</a><a class="ml" href="tienda.html#sin-alcohol">Sin alcohol</a><a class="ml" href="tienda.html#gift">Gift packs</a><a class="ml" href="tienda.html#merch">Copas y vasos</a></details>
+<details><summary>Ayuda</summary><a class="ml" href="como-comprar.html">Cómo comprar</a><a class="ml" href="como-comprar.html#pago">Pago</a><a class="ml" href="como-comprar.html#delivery">Delivery</a></details>
+<a class="plan big" href="https://wa.me/51983968434?text=Hola%20Premium%20Beers%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>Escríbenos al 983 968 434</a></div>
+<div class="srch" role="dialog" aria-label="Buscar"><div class="wrap"><div class="bar"><svg class="ico" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input type="search" placeholder="Busca una cerveza, un pack o una copa" aria-label="Buscar"><button data-close aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="bd"><div><h5 class="th5">Búsquedas populares</h5><div class="terms"></div></div><div><h5 class="rh">Promos del mes</h5><div class="res"></div><a class="all lnk"></a></div></div></div></div>
+<aside class="cart" aria-label="Tu pedido"><div class="ch"><h3>Tu pedido</h3><button data-close aria-label="Cerrar"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="ship"><span>Sin pago en la web: envías tu pedido por WhatsApp y coordinamos pago y delivery.</span></div><div class="cb"></div>
+<div class="cf"><div class="tot"><span>Total referencial</span><b>S/ 0</b></div><a class="btn wa full" href="pedido.html"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>Pedir por WhatsApp</a><p class="xs mu" style="text-align:center;margin-top:10px">El costo del delivery se confirma por WhatsApp</p></div></aside>
+<a class="chatb" href="https://wa.me/51983968434?text=Hola%20Premium%20Beers%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span></a>
+<div class="pop edad" role="dialog" aria-label="Mayoría de edad"><div class="bx one"><div class="tx"><img src="img/logo.png" alt="Premium Beers" style="height:96px;width:auto;margin:0 auto 18px">
+<h2 class="h2" style="font-size:32px">¿Eres mayor de 18 años?</h2><p class="mu" style="margin-top:10px">Para entrar a la tienda debes tener la edad legal para comprar bebidas alcohólicas.</p>
+<div class="opts" style="grid-template-columns:1fr 1fr"><a href="#" data-edad="1">Sí, soy mayor</a><a href="#" data-edad="0" class="no">No</a></div>
+<p class="xs mu nomenor" hidden style="margin-top:14px">Lo sentimos: no podemos venderte bebidas alcohólicas.</p></div></div></div>
+<div class="toast"></div>
+<script src="datos.js"></script><script src="app.js"></script></body></html>
