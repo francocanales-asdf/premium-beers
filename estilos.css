@@ -590,6 +590,6 @@ input[type=search]{min-width:0}
 @media (max-width:900px){.tools>div:last-child{width:100%}.tools select{flex:1;min-width:0}}
 /* hero con foto de Commons (27/11) */
 .hero .ph{margin:0;position:relative}
-.hero .ph img{object-position:50% 40%}
+.hero .ph img{object-position:50% 50%}
 .hero .ph figcaption{position:absolute;right:12px;top:10px;font-size:11px;background:rgba(0,0,0,.55);color:#ddd;border-radius:999px;padding:3px 10px}
 .hero .ph figcaption a{text-decoration:underline}
